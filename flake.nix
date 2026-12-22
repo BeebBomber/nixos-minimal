@@ -1,7 +1,7 @@
 {
   description = "Tiny NixOS server image";
 
-  inputs.nixpkgs.url = "path:/nix/store/vgmdc5mrvn9byp027m0pyj4rixgciw5r-source";
+  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
   outputs = { self, nixpkgs }:
     let
