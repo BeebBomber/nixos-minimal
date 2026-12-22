@@ -11,7 +11,7 @@ Partitioning: GPT, p1 = 64M ESP (FAT32), p2 = ext4 root. Bootloader: Limine (UEF
 ## Build
 
 ```bash
-cd /home/bomb/nixos-minimal
+cd /home/user/nixos-minimal
 nix build .#raw-efi        # result/smol.img
 nix build .#compressed     # result-zst/smol.img.zst
 ```
