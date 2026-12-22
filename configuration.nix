@@ -158,7 +158,7 @@
   # Replace this placeholder with your real public key before deploying!
   users.users.root.initialHashedPassword = "";
   users.users.root.openssh.authorizedKeys.keys = [
-    "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl placeholder-replace-me"
+    "ssh-ed25519 AAAAAANzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl placeholder-replace-me"
   ];
 
   # --- Size trimming ------------------------------------------------------
